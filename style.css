@@ -1,8 +1,9 @@
- HTML {
-  font-size: 20px;
+#workskin HTML {
+  font-size: 16px;
+  line-height: 1.6;
 }
 
- {
+#workskin {
   font-family: Palatino, Georgia, serif;
   margin-top: 50px;
   margin-bottom: 50px;
@@ -16,175 +17,260 @@
   color: black;
 }
 
- .preface {
-  font-size: 1rem;
-  text-align: justify;
-  padding: 5px 5px;
-  border: 2px solid rgba(128, 128, 128, 0.3);
-  box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.16), 0 1px 4px -1px rgba(0, 0, 0, 0.04);
+#workskin .right {
+  text-align: right;
 }
 
- h2 {
-  font-size: 2rem;
-  margin-bottom: 25px;
-  font-style: normal;
+#workskin .center {
   text-align: center;
 }
 
- h3 {
+#workskin .left {
+  text-align: left;
+}
+
+#workskin .justify {
+  text-align: justify;
+}
+
+#workskin .normal {
+  font-style: normal;
+}
+
+#workskin .italic {
+  font-style: italic;
+}
+
+#workskin .preface {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1rem;
+  padding: 5px 5px;
+  border: 2px solid rgba(128, 128, 128, 0.3);
+  box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.16), 0 1px 4px -1px rgba(0, 0, 0, 0.04);
+  line-height: 1.6;
+}
+
+#workskin h2 {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+#workskin h3 {
   display: none;
 }
 
- h4 {
-  font-size: 1.5rem;
-  font-style: normal;
-  text-align: left;
+#workskin h4 {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.2rem;
   margin: 15px 0px;
+  line-height: 1.6;
 }
 
- h5 {
+#workskin h5 {
+  font-family: Palatino, Georgia, serif;
   font-size: 1rem;
-  font-style: italic;
-  text-align: left;
+  line-height: 1.6;
 }
 
- .epigraph-bg1 {
+#workskin .epigraph-bg1 {
   background: url(https://i.imgur.com/Tx1mu1W.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: 50% 50%;
 }
 
- .epigraph {
-  text-align: justify;
+#workskin .epigraph {
+  font-family: Palatino, Georgia, serif;
   font-size: 1rem;
   margin: 5px;
   padding: 15px;
   border: 2px solid rgba(128, 128, 128, 0.3);
   box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.16), 0 1px 4px -1px rgba(0, 0, 0, 0.04);
+  line-height: 1.55;
 }
 
- .epigraph-fp {
+#workskin .epigraph-fp {
+  font-family: Palatino, Georgia, serif;
   padding: 0px;
   border: 0px;
   margin: 0px;
-  font-size: 1rem;
-  text-align: justify;
+  font-size: .90rem;
+  line-height: 1.55;
 }
 
- .epigraph-p {
+#workskin .epigraph-p {
+  font-family: Palatino, Georgia, serif;
   margin: 0px;
   padding: 0px;
   border: 0px;
   text-indent: 20px;
-  text-align: justify;
-  font-size: 1rem;
+  font-size: .90rem;
+  line-height: 1.55;
 }
 
- .epigraph-autor {
+#workskin .epigraph-autor {
+  font-family: Palatino, Georgia, serif;
+  font-variant: small-caps;
   padding: 0px;
   border: 0px;
   margin: 0px;
   font-size: 1rem;
-  text-align: right;
+  line-height: 1.55;
 }
 
- .story-title {
-  text-align: center;
-  font-size: 1rem;
+#workskin .epigraph-work {
+  font-family: Palatino, Georgia, serif;
+  font-style: italic;
+  padding: 0px;
+  border: 0px;
+  margin: 0px;
+  font-size: .90rem;
+  line-height: 1.55;
+}
+
+#workskin .story-title {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.2rem;
   font-variant: small-caps;
+  line-height: 1.6;
 }
 
- .card-border {
-  border: 6px solid rgb(135, 132, 141);
+#workskin .chapter-title {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.2rem;
+  font-variant: small-caps;
+  padding: 0px;
+  line-height: 1.6;
+}
+
+#workskin .card-border {
+  border: 8px solid rgb(110, 110, 110);
   border-radius: 3px;
 }
 
- .normal {
-  background-color: rgb(255, 255, 0, 0.3);
+#workskin .normal-mon {
+  background: url(https://i.imgur.com/sZAUDx9.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .effect {
-  background-color: rgb(255, 165, 0, 0.3);
+#workskin .effect-mon {
+  background: url(https://i.imgur.com/nLabloO.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .ritual {
-  background-color: rgb(173, 216, 230, 0.3);
+#workskin .ritual-mon {
+  background: url(https://i.imgur.com/xhNX2JN.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .fusion {
-  background-color: rgb(238, 130, 238, 0.3);
+#workskin .fusion-mon {
+  background: url(https://i.imgur.com/NS1XnJk.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .synchro {
-  background-color: rgb(255, 255, 255, 0.3);
+#workskin .synchro-mon {
+  background: url(https://i.imgur.com/4uES8lD.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .xyz {
-  background-color: rgb(0, 0, 0, 0.3);
+#workskin .xyz-mon {
+  background: url(https://i.imgur.com/Cjw4yZH.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
   color: white;
 }
 
- .link {
-  background-color: rgb(0, 0, 139, 0.3);
+#workskin .link-mon {
+  background: url(https://i.imgur.com/DUMz3XM.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .spell {
-  background-color: rgb(0, 128, 0, 0.3);
+#workskin .spell {
+  background: url(https://i.imgur.com/tqPVLnq.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .trap {
-  background-color: rgb(255, 0, 255, 0.3);
+#workskin .trap {
+  background: url(https://i.imgur.com/GqLZJWQ.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
 }
 
- .card-name {
+#workskin .card-name {
   text-align: center;
-  font-size: 1rem;
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.2rem;
   font-variant: small-caps;
-  border: 4px solid rgba(128, 128, 128, 0.2);
+  border: 6px solid rgba(255, 254, 254, 0.692);
   border-style: outset;
+  padding: 6px;
+  line-height: 1.6;
 }
 
- .card-details {
-  text-align: center;
-  font-size: 1rem;
+#workskin .card-details {
+  font-family: Palatino, Georgia, serif;
+  font-size: 1.1rem;
   font-variant: small-caps;
+  line-height: 1.6;
 }
 
- .card-pic {
-  border: 6px solid rgb(65, 50, 100);
+#workskin .card-pic {
+  border: 8px solid rgb(110, 110, 110);
   border-style: outset;
   text-align: center;
 }
 
- .quote-card {
+#workskin .quote-card {
+  font-family: Palatino, Georgia, serif;
   border: 4px solid orange;
   border-style: ridge;
-  text-align: justify;
   font-size: 1rem;
-  margin: 15px 10px;
+  color: black;
+  margin: 15px 0px;
   padding: 10px;
   background-color: whitesmoke;
+  line-height: 1.55;
 }
 
- .p-story {
+#workskin .p-story {
+  font-family: Palatino, Georgia, serif;
   margin: 0px;
   padding: 0px;
   border: 0px;
   text-indent: 20px;
-  text-align: justify;
   font-size: 1rem;
+  line-height: 1.55;
 }
 
- .first-p {
+#workskin .first-p {
+  font-family: Palatino, Georgia, serif;
   padding: 0px;
   border: 0px;
   margin: 0px;
   font-size: 1rem;
-  text-align: justify;
+  line-height: 1.55;
 }
 
- .first-p:first-letter {
+#workskin .first-p:first-letter {
+  font-family: Palatino, Georgia, serif;
   float: left;
   color: black;
   background: whitesmoke;
@@ -196,18 +282,20 @@
   margin-right: 2px;
 }
 
- .first-pa {
+#workskin .first-pa {
+  font-family: Palatino, Georgia, serif;
   padding: 0px;
   border: 0px;
   margin: 0px;
   font-size: 1rem;
-  text-align: justify;
+  line-height: 1.55;
 }
 
- .divider {
+#workskin .divider {
+  font-family: Palatino, Georgia, serif;
   padding: 0px;
   border: 0px;
   margin: 0px;
-  font-size: 1rem;
-  text-align: center;
+  font-size: 1.4rem;
+  line-height: 1.55;
 }
