@@ -1,3 +1,30 @@
+.contacto {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  padding: 15px 15px 20px 15px;
+  border: 2px solid rgba(128, 128, 128, 0.3);
+  border-radius: 15px;
+  box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.16), 0 1px 4px -1px rgba(0, 0, 0, 0.04);
+}
+
+.button {
+    display: flex;
+}
+
+.button-img {
+    width: 50px;
+    margin: 10px;
+}
+
+.button-text {
+    margin-left: 10px;
+}
+
+.link {
+    
+}
+
 .right {
     text-align: right;
 }
